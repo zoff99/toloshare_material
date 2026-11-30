@@ -196,7 +196,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines:0.19.2")
     implementation("io.ktor:ktor-client-core:3.6.1")
     // implementation("io.ktor:ktor-client-android:3.3.3")
-    implementation("io.ktor:ktor-client-apache5:3.6.1")
+    implementation("io.ktor:ktor-client-apache5:3.6.2")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-swing:1.11.0")
     val voyagerVersion = "2.2.21-1.10.3"
     implementation("cafe.adriel.voyager:voyager-screenmodel:${voyagerVersion}")
